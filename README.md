@@ -31,11 +31,11 @@ These are in [`automation_folder`](automation_folder/).
 | `Browser_Automation_and_Web_Scraping/Scapre_Currency.py` | Reads an exchange rate from a web page | `requests`, `beautifulsoup4` |
 | `Browser_Automation_and_Web_Scraping/Flask_Own_API.py` | Serves those exchange rates as a small API | `flask`, `requests`, `beautifulsoup4` |
 | `Browser_Automation_and_Web_Scraping/Scape_Simple_Text.py` | Saves a changing number from a web page every few seconds | `selenium`, Chrome, Python 3.12+ |
-| `Browser_Automation_and_Web_Scraping/api.py` | Saves a weather forecast to a file | `requests`, and your own OpenWeather key as `api_key` in the file |
+| `Browser_Automation_and_Web_Scraping/api.py` | Saves a weather forecast to a file | `requests`, and your own OpenWeather key in place of `'api_key'` on line 3 |
 | `Browser_Automation_and_Web_Scraping/main.py` | Checks a sentence with the LanguageTool API | `requests` |
 | `Right_Move_Scraper/app.py` | Opens Rightmove and searches a location | `selenium`, Chrome |
 | `Computer_Files_and_Folders/main.py` | Finds files with a word in their name | Nothing |
-| `Computer_Files_and_Folders/Destroy_Files_Forever.py` | Empties, then deletes, every `.txt` file in a folder called `destination` | Nothing |
+| `Computer_Files_and_Folders/Destroy_Files_Forever.py` | Empties, then deletes, every `.txt` file in a folder called `destination`, inside the folder you run it from | Nothing |
 
 Install what the scraping scripts use:
 
